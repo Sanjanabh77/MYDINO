@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fossil Fox</string>
+    <string name="description">A retro pixel fox running over buried bones</string>
+</resources>
